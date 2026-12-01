@@ -1,0 +1,345 @@
+{
+  "date": "2026-12-01",
+  "commodities": {
+    "gold": {
+      "metal": "gold",
+      "city": "Sialkot",
+      "slug": "sialkot",
+      "rate_24k_tola": 377200,
+      "adjustment": -860,
+      "adjustment_percent": -0.23,
+      "calculation_version": "2026.09.pathoor.v1",
+      "currency": "PKR",
+      "rate_22k_tola": 345767,
+      "rate_21k_tola": 330050
+    },
+    "silver": {
+      "metal": "silver",
+      "city": "Sialkot",
+      "slug": "sialkot",
+      "rate_tola": 4400,
+      "rate_10g": 3772,
+      "adjustment": -74,
+      "adjustment_percent": -0.23,
+      "calculation_version": "2026.05.v1",
+      "currency": "PKR"
+    }
+  },
+  "currencies": {
+    "date": "2026-11-30",
+    "rates": {
+      "AED": 75.2544,
+      "EUR": 301.788,
+      "GBP": 361.3274,
+      "SAR": 73.6709,
+      "USD": 276.4132
+    }
+  },
+  "prayer_times": {
+    "fajr": "05:18",
+    "sunrise": "06:45",
+    "dhuhr": "11:52",
+    "asr": "15:19",
+    "maghrib": "16:56",
+    "isha": "18:23"
+  },
+  "hijri": {
+    "day": 20,
+    "month_name": "Jumada al-thani",
+    "year": 1448,
+    "is_ramadan": false
+  },
+  "weather": null,
+  "fuel": {
+    "petrol": {
+      "price": 310,
+      "unit": "litre",
+      "effective_date": "2026-12-01",
+      "change": -2
+    },
+    "hsd": {
+      "price": 341,
+      "unit": "litre",
+      "effective_date": "2026-12-01",
+      "change": -5
+    }
+  },
+  "psx": {
+    "date": "2026-11-30",
+    "kse100": {
+      "level": 176739.16,
+      "change": -924.73,
+      "change_percent": -0.52,
+      "date": "2026-11-30"
+    },
+    "stocks": {
+      "OGDC": {
+        "symbol": "OGDC",
+        "previous_close": 310.02,
+        "open": 310.21,
+        "high": 311.0,
+        "low": 307.13,
+        "close": 307.86,
+        "change": -2.16,
+        "change_percent": -0.7,
+        "volume": 1253835
+      },
+      "PPL": {
+        "symbol": "PPL",
+        "previous_close": 222.19,
+        "open": 222.51,
+        "high": 223.1,
+        "low": 218.3,
+        "close": 218.65,
+        "change": -3.54,
+        "change_percent": -1.59,
+        "volume": 1588274
+      },
+      "MEBL": {
+        "symbol": "MEBL",
+        "previous_close": 548.74,
+        "open": 551.9,
+        "high": 552.0,
+        "low": 545.06,
+        "close": 547.6,
+        "change": -1.14,
+        "change_percent": -0.21,
+        "volume": 354266
+      },
+      "HUBC": {
+        "symbol": "HUBC",
+        "previous_close": 212.01,
+        "open": 213.05,
+        "high": 213.78,
+        "low": 210.0,
+        "close": 210.53,
+        "change": -1.48,
+        "change_percent": -0.7,
+        "volume": 2112332
+      },
+      "FFC": {
+        "symbol": "FFC",
+        "previous_close": 573.72,
+        "open": 576.0,
+        "high": 577.0,
+        "low": 570.2,
+        "close": 575.19,
+        "change": 1.47,
+        "change_percent": 0.26,
+        "volume": 933267
+      },
+      "LUCK": {
+        "symbol": "LUCK",
+        "previous_close": 423.61,
+        "open": 425.01,
+        "high": 426.5,
+        "low": 416.01,
+        "close": 417.54,
+        "change": -6.07,
+        "change_percent": -1.43,
+        "volume": 1043835
+      },
+      "BOP": {
+        "symbol": "BOP",
+        "previous_close": 30.93,
+        "open": 31.1,
+        "high": 31.5,
+        "low": 30.9,
+        "close": 30.97,
+        "change": 0.04,
+        "change_percent": 0.13,
+        "volume": 12228156
+      },
+      "EFERT": {
+        "symbol": "EFERT",
+        "previous_close": 221.46,
+        "open": 221.47,
+        "high": 222.51,
+        "low": 218.8,
+        "close": 219.58,
+        "change": -1.88,
+        "change_percent": -0.85,
+        "volume": 977197
+      },
+      "AIRLINK": {
+        "symbol": "AIRLINK",
+        "previous_close": 110.18,
+        "open": 110.92,
+        "high": 110.94,
+        "low": 109.4,
+        "close": 110.08,
+        "change": -0.1,
+        "change_percent": -0.09,
+        "volume": 189467
+      },
+      "PSO": {
+        "symbol": "PSO",
+        "previous_close": 358.96,
+        "open": 360.73,
+        "high": 361.0,
+        "low": 357.88,
+        "close": 358.51,
+        "change": -0.45,
+        "change_percent": -0.13,
+        "volume": 686557
+      },
+      "SYS": {
+        "symbol": "SYS",
+        "previous_close": 111.55,
+        "open": 111.5,
+        "high": 112.88,
+        "low": 111.0,
+        "close": 111.75,
+        "change": 0.2,
+        "change_percent": 0.18,
+        "volume": 1596217
+      },
+      "SAZEW": {
+        "symbol": "SAZEW",
+        "previous_close": 1433.75,
+        "open": 1436.0,
+        "high": 1447.98,
+        "low": 1411.0,
+        "close": 1421.16,
+        "change": -12.59,
+        "change_percent": -0.88,
+        "volume": 217823
+      },
+      "MARI": {
+        "symbol": "MARI",
+        "previous_close": 717.89,
+        "open": 719.0,
+        "high": 724.75,
+        "low": 717.0,
+        "close": 718.14,
+        "change": 0.25,
+        "change_percent": 0.03,
+        "volume": 503464
+      },
+      "ILP": {
+        "symbol": "ILP",
+        "previous_close": 104.54,
+        "open": 105.0,
+        "high": 105.5,
+        "low": 100.7,
+        "close": 101.37,
+        "change": -3.17,
+        "change_percent": -3.03,
+        "volume": 505058
+      },
+      "ISL": {
+        "symbol": "ISL",
+        "previous_close": 84.12,
+        "open": 84.13,
+        "high": 85.75,
+        "low": 84.0,
+        "close": 85.01,
+        "change": 0.89,
+        "change_percent": 1.06,
+        "volume": 228499
+      },
+      "FABL": {
+        "symbol": "FABL",
+        "previous_close": 92.97,
+        "open": 93.89,
+        "high": 93.89,
+        "low": 92.5,
+        "close": 92.75,
+        "change": -0.22,
+        "change_percent": -0.24,
+        "volume": 253334
+      },
+      "MTL": {
+        "symbol": "MTL",
+        "previous_close": 296.27,
+        "open": 297.7,
+        "high": 300.31,
+        "low": 296.5,
+        "close": 298.57,
+        "change": 2.3,
+        "change_percent": 0.78,
+        "volume": 269156
+      },
+      "SNGP": {
+        "symbol": "SNGP",
+        "previous_close": 90.29,
+        "open": 90.48,
+        "high": 90.64,
+        "low": 89.85,
+        "close": 90.04,
+        "change": -0.25,
+        "change_percent": -0.28,
+        "volume": 982553
+      },
+      "DCR": {
+        "symbol": "DCR",
+        "previous_close": 38.96,
+        "open": 39.0,
+        "high": 39.0,
+        "low": 38.71,
+        "close": 38.93,
+        "change": -0.03,
+        "change_percent": -0.08,
+        "volume": 197134
+      },
+      "HINOON": {
+        "symbol": "HINOON",
+        "previous_close": 980.84,
+        "open": 984.44,
+        "high": 987.0,
+        "low": 973.5,
+        "close": 982.24,
+        "change": 1.4,
+        "change_percent": 0.14,
+        "volume": 48775
+      },
+      "ABOT": {
+        "symbol": "ABOT",
+        "previous_close": 1020.0,
+        "open": 1023.99,
+        "high": 1025.0,
+        "low": 1005.0,
+        "close": 1011.7,
+        "change": -8.3,
+        "change_percent": -0.81,
+        "volume": 26310
+      },
+      "HALEON": {
+        "symbol": "HALEON",
+        "previous_close": 668.91,
+        "open": 669.16,
+        "high": 675.0,
+        "low": 668.0,
+        "close": 669.09,
+        "change": 0.18,
+        "change_percent": 0.03,
+        "volume": 8954
+      },
+      "FEROZ": {
+        "symbol": "FEROZ",
+        "previous_close": 352.19,
+        "open": 357.47,
+        "high": 359.9,
+        "low": 352.25,
+        "close": 353.55,
+        "change": 1.36,
+        "change_percent": 0.39,
+        "volume": 1005
+      },
+      "GHNI": {
+        "symbol": "GHNI",
+        "previous_close": 1183.27,
+        "open": 1185.01,
+        "high": 1207.99,
+        "low": 1184.01,
+        "close": 1198.99,
+        "change": 15.72,
+        "change_percent": 1.33,
+        "volume": 53933
+      }
+    }
+  },
+  "errors": {
+    "weather": "Data unavailable"
+  }
+}
