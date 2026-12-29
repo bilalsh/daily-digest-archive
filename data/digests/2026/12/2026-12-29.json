@@ -1,0 +1,361 @@
+{
+  "date": "2026-12-29",
+  "commodities": {
+    "gold": {
+      "metal": "gold",
+      "city": "Sialkot",
+      "slug": "sialkot",
+      "rate_24k_tola": 373000,
+      "adjustment": -815,
+      "adjustment_percent": -0.23,
+      "calculation_version": "2026.09.pathoor.v1",
+      "currency": "PKR",
+      "rate_22k_tola": 341917,
+      "rate_21k_tola": 326375
+    },
+    "silver": {
+      "metal": "silver",
+      "city": "Sialkot",
+      "slug": "sialkot",
+      "rate_tola": 4400,
+      "rate_10g": 3772,
+      "adjustment": 35,
+      "adjustment_percent": -0.23,
+      "calculation_version": "2026.05.v1",
+      "currency": "PKR"
+    }
+  },
+  "currencies": {
+    "date": "2026-12-28",
+    "rates": {
+      "AED": 75.1747,
+      "EUR": 294.9595,
+      "GBP": 352.4301,
+      "SAR": 73.5624,
+      "USD": 276.1018
+    }
+  },
+  "prayer_times": {
+    "fajr": "05:35",
+    "sunrise": "07:03",
+    "dhuhr": "12:05",
+    "asr": "15:27",
+    "maghrib": "17:05",
+    "isha": "18:33"
+  },
+  "hijri": {
+    "day": 19,
+    "month_name": "Rajab",
+    "year": 1448,
+    "is_ramadan": false
+  },
+  "weather": {
+    "summary": "Mostly sunny",
+    "primary_condition": "Mostly sunny",
+    "significant_weather": null,
+    "temperature_max": 14.2,
+    "temperature_min": 4.5,
+    "apparent_temperature_max": 11.8,
+    "humidity": 66,
+    "wind_speed_max": 11.7,
+    "precipitation_sum": 0.0,
+    "sunrise": "07:02",
+    "sunset": "17:04",
+    "uv_index_max": 3.6,
+    "uv_category": "Moderate",
+    "air_quality": {
+      "aqi": 187,
+      "category": "Unhealthy"
+    }
+  },
+  "fuel": {
+    "petrol": {
+      "price": 305,
+      "unit": "litre",
+      "effective_date": "2026-12-29",
+      "change": 0
+    },
+    "hsd": {
+      "price": 314,
+      "unit": "litre",
+      "effective_date": "2026-12-29",
+      "change": 0
+    }
+  },
+  "psx": {
+    "date": "2026-12-28",
+    "kse100": {
+      "level": 166739.28,
+      "change": -487.37,
+      "change_percent": -0.29,
+      "date": "2026-12-28"
+    },
+    "stocks": {
+      "OGDC": {
+        "symbol": "OGDC",
+        "previous_close": 279.12,
+        "open": 279.4,
+        "high": 279.4,
+        "low": 275.47,
+        "close": 276.34,
+        "change": -2.78,
+        "change_percent": -1.0,
+        "volume": 915292
+      },
+      "PPL": {
+        "symbol": "PPL",
+        "previous_close": 199.51,
+        "open": 199.4,
+        "high": 199.6,
+        "low": 196.5,
+        "close": 197.12,
+        "change": -2.39,
+        "change_percent": -1.2,
+        "volume": 739777
+      },
+      "MEBL": {
+        "symbol": "MEBL",
+        "previous_close": 535.67,
+        "open": 535.67,
+        "high": 539.88,
+        "low": 533.4,
+        "close": 537.54,
+        "change": 1.87,
+        "change_percent": 0.35,
+        "volume": 227342
+      },
+      "HUBC": {
+        "symbol": "HUBC",
+        "previous_close": 207.3,
+        "open": 207.0,
+        "high": 209.9,
+        "low": 206.8,
+        "close": 208.52,
+        "change": 1.22,
+        "change_percent": 0.59,
+        "volume": 998204
+      },
+      "FFC": {
+        "symbol": "FFC",
+        "previous_close": 575.4,
+        "open": 575.6,
+        "high": 577.5,
+        "low": 574.11,
+        "close": 575.07,
+        "change": -0.33,
+        "change_percent": -0.06,
+        "volume": 253743
+      },
+      "LUCK": {
+        "symbol": "LUCK",
+        "previous_close": 402.33,
+        "open": 402.33,
+        "high": 403.0,
+        "low": 400.83,
+        "close": 401.83,
+        "change": -0.5,
+        "change_percent": -0.12,
+        "volume": 801829
+      },
+      "BOP": {
+        "symbol": "BOP",
+        "previous_close": 27.53,
+        "open": 27.5,
+        "high": 27.65,
+        "low": 27.15,
+        "close": 27.32,
+        "change": -0.21,
+        "change_percent": -0.76,
+        "volume": 5121515
+      },
+      "EFERT": {
+        "symbol": "EFERT",
+        "previous_close": 224.02,
+        "open": 223.0,
+        "high": 224.87,
+        "low": 222.15,
+        "close": 222.8,
+        "change": -1.22,
+        "change_percent": -0.54,
+        "volume": 302723
+      },
+      "AIRLINK": {
+        "symbol": "AIRLINK",
+        "previous_close": 95.3,
+        "open": 95.0,
+        "high": 95.89,
+        "low": 94.0,
+        "close": 94.37,
+        "change": -0.93,
+        "change_percent": -0.98,
+        "volume": 186297
+      },
+      "PSO": {
+        "symbol": "PSO",
+        "previous_close": 342.24,
+        "open": 342.24,
+        "high": 343.0,
+        "low": 341.06,
+        "close": 341.37,
+        "change": -0.87,
+        "change_percent": -0.25,
+        "volume": 200439
+      },
+      "SYS": {
+        "symbol": "SYS",
+        "previous_close": 114.04,
+        "open": 114.04,
+        "high": 114.45,
+        "low": 113.1,
+        "close": 113.65,
+        "change": -0.39,
+        "change_percent": -0.34,
+        "volume": 204823
+      },
+      "SAZEW": {
+        "symbol": "SAZEW",
+        "previous_close": 1260.67,
+        "open": 1260.67,
+        "high": 1264.0,
+        "low": 1230.11,
+        "close": 1239.52,
+        "change": -21.15,
+        "change_percent": -1.68,
+        "volume": 60230
+      },
+      "MARI": {
+        "symbol": "MARI",
+        "previous_close": 672.22,
+        "open": 672.0,
+        "high": 675.0,
+        "low": 665.55,
+        "close": 667.68,
+        "change": -4.54,
+        "change_percent": -0.68,
+        "volume": 212705
+      },
+      "ILP": {
+        "symbol": "ILP",
+        "previous_close": 97.99,
+        "open": 97.99,
+        "high": 98.94,
+        "low": 96.17,
+        "close": 96.9,
+        "change": -1.09,
+        "change_percent": -1.11,
+        "volume": 236390
+      },
+      "ISL": {
+        "symbol": "ISL",
+        "previous_close": 80.25,
+        "open": 80.3,
+        "high": 80.97,
+        "low": 79.76,
+        "close": 80.05,
+        "change": -0.2,
+        "change_percent": -0.25,
+        "volume": 14838
+      },
+      "FABL": {
+        "symbol": "FABL",
+        "previous_close": 90.86,
+        "open": 91.0,
+        "high": 91.49,
+        "low": 90.6,
+        "close": 90.68,
+        "change": -0.18,
+        "change_percent": -0.2,
+        "volume": 170585
+      },
+      "MTL": {
+        "symbol": "MTL",
+        "previous_close": 295.9,
+        "open": 293.01,
+        "high": 295.5,
+        "low": 290.0,
+        "close": 292.01,
+        "change": -3.89,
+        "change_percent": -1.31,
+        "volume": 189596
+      },
+      "SNGP": {
+        "symbol": "SNGP",
+        "previous_close": 79.66,
+        "open": 79.7,
+        "high": 80.19,
+        "low": 79.0,
+        "close": 80.0,
+        "change": 0.34,
+        "change_percent": 0.43,
+        "volume": 822881
+      },
+      "DCR": {
+        "symbol": "DCR",
+        "previous_close": 38.96,
+        "open": 38.96,
+        "high": 39.15,
+        "low": 38.96,
+        "close": 39.05,
+        "change": 0.09,
+        "change_percent": 0.23,
+        "volume": 129159
+      },
+      "HINOON": {
+        "symbol": "HINOON",
+        "previous_close": 969.71,
+        "open": 970.0,
+        "high": 978.0,
+        "low": 960.0,
+        "close": 963.18,
+        "change": -6.53,
+        "change_percent": -0.67,
+        "volume": 4302
+      },
+      "ABOT": {
+        "symbol": "ABOT",
+        "previous_close": 1030.31,
+        "open": 1039.9,
+        "high": 1050.0,
+        "low": 1035.0,
+        "close": 1038.27,
+        "change": 7.96,
+        "change_percent": 0.77,
+        "volume": 854
+      },
+      "HALEON": {
+        "symbol": "HALEON",
+        "previous_close": 668.48,
+        "open": 667.0,
+        "high": 671.0,
+        "low": 666.05,
+        "close": 668.6,
+        "change": 0.12,
+        "change_percent": 0.02,
+        "volume": 19345
+      },
+      "FEROZ": {
+        "symbol": "FEROZ",
+        "previous_close": 345.03,
+        "open": 344.5,
+        "high": 344.5,
+        "low": 341.0,
+        "close": 341.15,
+        "change": -3.88,
+        "change_percent": -1.12,
+        "volume": 1415
+      },
+      "GHNI": {
+        "symbol": "GHNI",
+        "previous_close": 1098.38,
+        "open": 1099.0,
+        "high": 1101.0,
+        "low": 1080.0,
+        "close": 1085.28,
+        "change": -13.1,
+        "change_percent": -1.19,
+        "volume": 15836
+      }
+    }
+  },
+  "errors": {}
+}
