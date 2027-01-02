@@ -1,0 +1,89 @@
+{
+  "date": "2027-01-02",
+  "commodities": {
+    "gold": {
+      "metal": "gold",
+      "city": "Sialkot",
+      "slug": "sialkot",
+      "rate_24k_tola": 369600,
+      "adjustment": -964,
+      "adjustment_percent": -0.23,
+      "calculation_version": "2026.09.pathoor.v1",
+      "currency": "PKR",
+      "rate_22k_tola": 338800,
+      "rate_21k_tola": 323400
+    },
+    "silver": {
+      "metal": "silver",
+      "city": "Sialkot",
+      "slug": "sialkot",
+      "rate_tola": 4400,
+      "rate_10g": 3772,
+      "adjustment": 23,
+      "adjustment_percent": -0.23,
+      "calculation_version": "2026.05.v1",
+      "currency": "PKR"
+    }
+  },
+  "currencies": {
+    "date": "2026-12-31",
+    "rates": {
+      "AED": 75.1605,
+      "EUR": 291.9124,
+      "GBP": 350.2148,
+      "SAR": 73.5357,
+      "USD": 276.0531
+    }
+  },
+  "prayer_times": {
+    "fajr": "05:36",
+    "sunrise": "07:04",
+    "dhuhr": "12:07",
+    "asr": "15:30",
+    "maghrib": "17:08",
+    "isha": "18:35"
+  },
+  "hijri": {
+    "day": 23,
+    "month_name": "Rajab",
+    "year": 1448,
+    "is_ramadan": false
+  },
+  "weather": {
+    "summary": "Overcast",
+    "primary_condition": "Overcast",
+    "significant_weather": null,
+    "temperature_max": 14.2,
+    "temperature_min": 7.4,
+    "apparent_temperature_max": 13.4,
+    "humidity": 78,
+    "wind_speed_max": 11.6,
+    "precipitation_sum": 0.0,
+    "sunrise": "07:03",
+    "sunset": "17:07",
+    "uv_index_max": 2.45,
+    "uv_category": "Moderate",
+    "air_quality": {
+      "aqi": 215,
+      "category": "Very Unhealthy"
+    }
+  },
+  "fuel": {
+    "petrol": {
+      "price": 308,
+      "unit": "litre",
+      "effective_date": "2027-01-02",
+      "change": 2
+    },
+    "hsd": {
+      "price": 309,
+      "unit": "litre",
+      "effective_date": "2027-01-02",
+      "change": -2
+    }
+  },
+  "psx": null,
+  "errors": {
+    "psx": "Data unavailable"
+  }
+}
